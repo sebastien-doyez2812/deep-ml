@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:46:02.518Z",
+  "generated_at": "2026-12-09T21:07:05.028Z",
   "items": {
     "problem:6": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-09T20:45:59.216Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:11": {
+      "kind": "problem",
+      "id": "11",
+      "title": "Solve Linear Equations using Jacobi Method",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/11",
+      "path": "problems/0011-solve-linear-equations-using-jacobi-method",
+      "first_solved_at": "2026-12-09T21:07:04.543Z",
+      "last_pushed_at": "2026-12-09T21:07:04.543Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
