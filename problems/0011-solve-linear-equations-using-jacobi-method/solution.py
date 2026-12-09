@@ -2,15 +2,17 @@ import numpy as np
 
 
 def solve_jacobi(A: np.ndarray, b: np.ndarray, n: int) -> list:
-    X = np.zeros((3,1))
+    X = np.zeros((len(b),1))
+    b = np.asarray(b, dtype=float).reshape(-1, 1)
+    D = np.diag(A) * np.identity(len(b))
+    R = A - D
 
     while n > 0:
-        newX0 = (b[0] - X[1]*A[0, 1] - X[2] * A[0, 2])/A[0,0]
-        newX1 = (b[1] - X[0]*A[1, 0] - X[2] * A[1, 2])/A[1,1]
-        newX2 = (b[2] - X[0]*A[2, 0] - X[1] * A[2, 1])/A[2,2]
-        n -=1
-        X[0] = np.round(newX0, 4)
-        X[1] = np.round(newX1, 4)
-        X[2] = np.round(newX2, 4)
+        inv_diag = np.zeros((len(b), len(b)))
+        for idx in range(len((b))):
+            inv_diag[idx, idx] = float(1 / D[idx, idx])
+            
+        X = inv_diag @ (b- R @ X) 
 
-    return [float(X[idx][0]) for idx in range(3)]
+        n -= 1
+    return [np.round(float(X[idx][0]), 4) for idx in range(3)]
