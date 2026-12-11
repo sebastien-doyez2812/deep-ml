@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
+**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-12-11 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-09 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
+| [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-12-11 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-09 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 
 ---

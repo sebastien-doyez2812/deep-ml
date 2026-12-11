@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:44:52.959Z",
+  "generated_at": "2026-12-11T21:05:18.448Z",
   "items": {
     "problem:6": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-11T20:44:52.387Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:68": {
+      "kind": "problem",
+      "id": "68",
+      "title": "Find the column space of a matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/68",
+      "path": "problems/0068-find-the-column-space-of-a-matrix",
+      "first_solved_at": "2026-12-11T21:05:18.032Z",
+      "last_pushed_at": "2026-12-11T21:05:18.032Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
