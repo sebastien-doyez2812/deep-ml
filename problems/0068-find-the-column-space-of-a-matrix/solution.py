@@ -8,7 +8,6 @@ def matrix_image(A):
   row = 0
 
   for col in range(n_cols):
-    # 1. Chercher la plus grande valeur absolue sous la ligne courante
     sub_col = np.abs(M[row:, col])
     pivot_offset = np.argmax(sub_col)
     pivot_row = row + pivot_offset
