@@ -38,37 +38,3 @@ def k_means_clustering(points: list[tuple[float, ...]], k: int, initial_centroid
             else:
                 new_centroid.append(curr_centroid)
     return new_centroid
-
-# def k_means_clustering(points: list[tuple[float, ...]], k: int, initial_centroids: list[tuple[float, ...]], max_iterations: int) -> list[tuple[float, ...]]:
-#     centroids = initial_centroids
-#     for n in range(max_iterations):
-#         dists = []
-#         for curr_pt in points:
-#             closest_point = centroids[0]
-#             closest_distance = distance_eucli(curr_pt, centroids[0])
-
-#             for i in range(1, k):
-#                 distance =  distance_eucli(curr_pt, centroids[i])
-#                 if closest_distance > distance:
-#                     closest_point = centroids[i]
-#                     closest_distance = distance
-#             dists.append((curr_pt,closest_point, closest_distance))
-
-#         new_centroid = []
-#         for curr_centroid in centroids:
-#             nb = 0
-#             sum_x = 0.0
-#             sum_y = 0.0
-
-#             for elements in dists:
-#                 if elements[1] == curr_centroid:
-#                     pt = elements[0]
-#                     nb += 1
-#                     sum_x += pt[0]
-#                     sum_y += pt[1]
-
-#             if nb > 0:
-#                 new_centroid.append((sum_x / nb, sum_y / nb))
-#             else:
-#                 new_centroid.append(curr_centroid)
-#     return new_centroid
