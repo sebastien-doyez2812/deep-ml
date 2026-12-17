@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:23:06.715Z",
+  "generated_at": "2026-12-17T15:51:02.066Z",
   "items": {
     "problem:6": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-17T15:23:05.724Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-17T15:51:01.252Z",
+      "last_pushed_at": "2026-12-17T15:51:01.252Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
